@@ -1,7 +1,19 @@
+# Virtual environments
 venv/
-data/
-notebooks/data/
+.venv/
+
+# Python cache & bytecode
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
 .ipynb_checkpoints/
+
+# Raw / downloaded datasets
+data/
+notebooks/data/
+
+# OS metadata
 .DS_Store

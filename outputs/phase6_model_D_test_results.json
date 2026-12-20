@@ -1,0 +1,205 @@
+{
+  "model_name": "Model D",
+  "architecture": "784 -> 256 -> 128 -> 10",
+  "parameter_count": 235146,
+  "test_images": 10000,
+  "correct_predictions": 9764,
+  "incorrect_predictions": 236,
+  "test_accuracy": 0.9764,
+  "test_accuracy_percent": 97.64,
+  "test_loss": 0.076655,
+  "per_digit_metrics": {
+    "0": {
+      "precision": 0.975806,
+      "recall": 0.987755,
+      "f1_score": 0.981744,
+      "support": 980
+    },
+    "1": {
+      "precision": 0.985179,
+      "recall": 0.995595,
+      "f1_score": 0.990359,
+      "support": 1135
+    },
+    "2": {
+      "precision": 0.985222,
+      "recall": 0.968992,
+      "f1_score": 0.97704,
+      "support": 1032
+    },
+    "3": {
+      "precision": 0.964113,
+      "recall": 0.984158,
+      "f1_score": 0.974032,
+      "support": 1010
+    },
+    "4": {
+      "precision": 0.969,
+      "recall": 0.986762,
+      "f1_score": 0.9778,
+      "support": 982
+    },
+    "5": {
+      "precision": 0.959341,
+      "recall": 0.9787,
+      "f1_score": 0.968923,
+      "support": 892
+    },
+    "6": {
+      "precision": 0.984211,
+      "recall": 0.975992,
+      "f1_score": 0.980084,
+      "support": 958
+    },
+    "7": {
+      "precision": 0.9683,
+      "recall": 0.980545,
+      "f1_score": 0.974384,
+      "support": 1028
+    },
+    "8": {
+      "precision": 0.980188,
+      "recall": 0.965092,
+      "f1_score": 0.972581,
+      "support": 974
+    },
+    "9": {
+      "precision": 0.991623,
+      "recall": 0.938553,
+      "f1_score": 0.964358,
+      "support": 1009
+    }
+  },
+  "macro_averages": {
+    "precision": 0.976298,
+    "recall": 0.976214,
+    "f1_score": 0.976131
+  },
+  "weighted_averages": {
+    "precision": 0.97658,
+    "recall": 0.9764,
+    "f1_score": 0.976364
+  },
+  "confusion_matrix": [
+    [
+      968,
+      0,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      0
+    ],
+    [
+      0,
+      1130,
+      1,
+      0,
+      0,
+      1,
+      2,
+      0,
+      1,
+      0
+    ],
+    [
+      6,
+      3,
+      1000,
+      4,
+      4,
+      1,
+      3,
+      6,
+      5,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      994,
+      0,
+      6,
+      0,
+      3,
+      2,
+      1
+    ],
+    [
+      2,
+      0,
+      1,
+      0,
+      969,
+      0,
+      4,
+      3,
+      0,
+      3
+    ],
+    [
+      2,
+      0,
+      0,
+      12,
+      1,
+      873,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      4,
+      3,
+      0,
+      0,
+      3,
+      9,
+      935,
+      1,
+      3,
+      0
+    ],
+    [
+      1,
+      6,
+      7,
+      3,
+      0,
+      1,
+      0,
+      1008,
+      0,
+      2
+    ],
+    [
+      7,
+      0,
+      1,
+      6,
+      3,
+      9,
+      3,
+      4,
+      940,
+      1
+    ],
+    [
+      2,
+      5,
+      0,
+      11,
+      18,
+      8,
+      0,
+      13,
+      5,
+      947
+    ]
+  ]
+}

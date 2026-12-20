@@ -1,0 +1,15 @@
+{
+  "selection_basis": "validation_only_not_test_set",
+  "selected_model": "Model D",
+  "selected_architecture": "784 -> 256 -> 128 -> 10",
+  "selected_checkpoint": "phase6_model_D_best.pth",
+  "best_epoch": 4,
+  "best_validation_accuracy": 0.973,
+  "best_validation_loss": 0.0858,
+  "parameter_count": 235146,
+  "alternative_model": "Model C",
+  "alternative_checkpoint": "phase6_model_C_best.pth",
+  "alternative_validation_accuracy": 0.9715,
+  "alternative_parameter_count": 109386,
+  "selection_reason": "Highest validation accuracy and lowest validation loss (validation-based selection, not a test-set result)."
+}
